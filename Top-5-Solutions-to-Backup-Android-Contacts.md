@@ -25,7 +25,7 @@ This app specializes in backing up contacts. Your contacts will be backed up on 
 3.Edit your “Backup Path ” in your phone settings.
 4.Choose “App Auto Backup” in settings to ensure the regular backup.
 
-****Top 5: Save Android Contacts with 123 Contact Backup App ****
+**Top 5: Save Android Contacts with 123 Contact Backup App **
 1.Download the app from Google Play, run it and choose what types of contacts you want to backup.
 2.Select your backup’s format- CSV (for Outlook import) or Text (human readable) and enter your email address.
 3.Hit the “Back Up” button to finish.
