@@ -7,7 +7,7 @@ Don’t panic if you encounter the same problem. Here are two ways to help you r
 **Option 1: Recover Deleted Photos from Motorola on Mac **
  
 
-[Jihosoft Android Data Recovery](http://www.androidrecoveryformac.com/)can help you restore lost photos from your Motorola phones on Mac computer. If you want a windows version, you can feel free to download Android Data Recovery for Windows. Follow the simple steps to recover photos with the Mac version.
+[Jihosoft Android Data Recovery](http://www.androidrecoveryformac.com/) can help you restore lost photos from your Motorola phones on Mac computer. If you want a windows version, you can feel free to download Android Data Recovery for Windows. Follow the simple steps to recover photos with the Mac version.
 
 1.Connect your Motorola phone to Mac via USB cable.
 2.Scan deleted photos.
@@ -17,10 +17,7 @@ Don’t panic if you encounter the same problem. Here are two ways to help you r
 
 **Notes:**
 1.Do not use your Motorola Atrix, Droid, Razr or other Motorola phones after deleting photos, because your lost pictures might be overwritten by new data.
-2.You have to enable the USB debugging when you connect your phone to Mac.
-
-http://www.jihosoft.com/android-recovery/how-to-enable-usb-debugging.html
-
+2.You have to [enable the USB debugging](http://www.jihosoft.com/android-recovery/how-to-enable-usb-debugging.html) when you connect your phone to Mac.
 3.Android Data Recovery works well not only on recovering photos, but also on recovering contacts, SMS messages, and call logs from Motorola phones.
 4.Android Data Recovery also supports Samsung, Sony, Google, LG, HTC, Huawei and other phone types.
 
