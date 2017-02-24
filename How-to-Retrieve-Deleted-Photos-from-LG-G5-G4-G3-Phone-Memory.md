@@ -26,7 +26,7 @@ This will prevent any updates on your LG.
 
 **Steps to Retrieve Deleted Photos from LG** 
 
-1.Download this LG data recovery software and run it on your computer.
+1.[Download this LG Data recovery software](http://www.jihosoft.com/dl/?id=androidrecovery) and run it on your computer.
 
 2.Select the file types you need. Only choosing what you need instead of all can save a lot time.
 
