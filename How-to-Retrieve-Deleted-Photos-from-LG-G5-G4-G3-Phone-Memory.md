@@ -44,7 +44,7 @@ More Information:
 
 [LG Data Recovery – How to Recover Deleted Files from LG G4/G3/G2 Phone](http://www.jihosoft.com/android-recovery/lg-data-recovery.html)
 
-[Samsung Galaxy S7 Data Recovery - Recover Photos, Contacts, Messages from Galaxy S7/S7 Edge (http://www.jihosoft.com/android-recovery/galaxy-s7-data-recovery.html)
+[Samsung Galaxy S7 Data Recovery - Recover Photos, Contacts, Messages from Galaxy S7/S7 Edge] (http://www.jihosoft.com/android-recovery/galaxy-s7-data-recovery.html)
 
 [How to Recover Deleted Photos from the New HTC One M8](http://www.jihosoft.com/recover-data/htc-one-m8-recovery.html)
 
