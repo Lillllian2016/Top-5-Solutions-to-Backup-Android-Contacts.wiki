@@ -38,6 +38,7 @@ This will prevent any updates on your LG.
 
 
 **Prevent Photo Loss on LG**
+
 The method above is recommended when you do not have a backup. That is the only way for you to get back your lost images with no backup. If you want to protect your photos in advance, you need backup them up. 
 
 More Information:
