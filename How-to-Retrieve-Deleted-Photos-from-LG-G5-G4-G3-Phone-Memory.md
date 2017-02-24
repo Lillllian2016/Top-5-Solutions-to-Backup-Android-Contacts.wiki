@@ -17,14 +17,14 @@ Features:
 
 2.It allows to mark only what you need to restore.
 
-Preparations before Scanning LG G5/G4/G3
+**Preparations before Scanning LG G5/G4/G3**
 
 1.After losing photos, you’d better stop using your LG devices. Any new data written into your phone might overwrite your lost pictures and make them unrecoverable.
 
 2.Turn off the connection between your LG and the internet of 2G/3G/4G or WiFi.
 This will prevent any updates on your LG.
 
-Steps to Retrieve Deleted Photos from LG 
+**Steps to Retrieve Deleted Photos from LG** 
 
 1.Download this LG data recovery software and run it on your computer.
 
